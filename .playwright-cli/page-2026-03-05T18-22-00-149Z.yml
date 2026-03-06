@@ -1,0 +1,258 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img "Quốc Huy Việt Nam" [ref=e7]
+        - generic [ref=e8]: Lê Ngô Hồng Vũ
+      - button "Mở menu" [ref=e9]:
+        - img [ref=e11]
+  - generic [ref=e18]:
+    - generic [ref=e20]:
+      - generic [ref=e24]:
+        - img "Đại úy Lê Ngô Hồng Vũ"
+      - generic [ref=e25]:
+        - img "Quốc huy Việt Nam" [ref=e28]
+        - heading "CHƯƠNG TRÌNH HÀNH ĐỘNG" [level=3] [ref=e29]
+        - heading "ÔNG LÊ NGÔ HỒNG VŨ" [level=4] [ref=e30]
+        - generic [ref=e31]:
+          - paragraph [ref=e32]: ỦY VIÊN BAN THƯỜNG VỤ ĐẢNG ỦY
+          - paragraph [ref=e33]: BÍ THƯ CHI BỘ
+          - paragraph [ref=e34]: TRƯỞNG CÔNG AN PHƯỜNG LÂM VIÊN – ĐÀ LẠT
+        - generic [ref=e35]:
+          - paragraph [ref=e36]: ỨNG CỬ VIÊN
+          - generic [ref=e37]:
+            - paragraph [ref=e38]: ĐẠI BIỂU HĐND PHƯỜNG LÂM VIÊN - ĐÀ LẠT
+            - paragraph [ref=e39]: KHÓA II • NHIỆM KỲ 2026 – 2031
+        - generic [ref=e40]:
+          - heading "ĐƠN VỊ BẦU CỬ SỐ 01" [level=5] [ref=e41]
+          - generic [ref=e42]:
+            - generic [ref=e43]: • ĐA THIỆN 1
+            - generic [ref=e44]: • ĐA THIỆN 2
+            - generic [ref=e45]: • PHÙ ĐỔNG THIÊN VƯƠNG
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - img [ref=e50]
+        - heading "Thông tin ứng cử viên" [level=2] [ref=e53]
+      - generic [ref=e54]:
+        - generic [ref=e56]:
+          - img [ref=e58]
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Họ và tên
+            - paragraph [ref=e63]: Lê Ngô Hồng Vũ
+        - generic [ref=e65]:
+          - img [ref=e67]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Ngày sinh
+            - paragraph [ref=e71]: 29/01/1993
+        - generic [ref=e73]:
+          - img [ref=e75]
+          - generic [ref=e78]:
+            - paragraph [ref=e79]: Quê quán
+            - paragraph [ref=e80]: Phường Đông Ninh Hòa, tỉnh Khánh Hòa
+        - generic [ref=e82]:
+          - img [ref=e84]
+          - generic [ref=e87]:
+            - paragraph [ref=e88]: Nơi ở hiện nay
+            - paragraph [ref=e89]: 40 Thánh Tâm, Phường Cam Ly – Đà Lạt, tỉnh Lâm Đồng
+        - generic [ref=e91]:
+          - img [ref=e93]
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Chức vụ công tác
+            - paragraph [ref=e98]: Ủy viên Ban thường vụ Đảng ủy, Bí thư chi bộ, Trưởng Công an phường Lâm Viên – Đà Lạt
+        - generic [ref=e100]:
+          - img [ref=e102]
+          - generic [ref=e104]:
+            - paragraph [ref=e105]: Trình độ học vấn
+            - paragraph [ref=e106]: 12/12
+        - generic [ref=e108]:
+          - img [ref=e110]
+          - generic [ref=e113]:
+            - paragraph [ref=e114]: Trình độ chuyên môn
+            - paragraph [ref=e115]: Đại học CSND (Điều tra hình sự); Thạc sỹ Luật (Tội phạm học và Phòng ngừa tội phạm)
+    - generic [ref=e116]:
+      - generic:
+        - img
+      - generic [ref=e118]:
+        - img [ref=e120]
+        - paragraph [ref=e123]: "\"Lời đầu tiên tôi xin gửi đến các đồng chí Lãnh đạo cấp ủy chính quyền địa phương và toàn thể quý vị cử tri lời chào trân trọng, lời chúc sức khỏe, hạnh phúc và thành công. Tôi xin chân thành cảm ơn Ủy ban bầu cử phường, UBMTTQ Việt Nam phường và cử tri nơi công tác, cư trú đã tin tưởng tín nhiệm giới thiệu tôi tham gia ứng cử đại biểu HĐND phường Lâm Viên - Đà Lạt nhiệm kỳ 2026-2031 tại đơn vị bầu cử số 1.\""
+        - paragraph [ref=e125]:
+          - text: "\"Đây là niềm tự hào, vinh dự lớn lao và cũng là trách nhiệm to lớn đối với bản thân tôi trong thực hiện chức trách nhiệm vụ được giao với khẩu hiệu hành động"
+          - generic [ref=e126]:
+            - text: "\"Vì nước quên thân,"
+            - text: Vì dân phục vụ"
+          - generic [ref=e127]: gắn với phong trào thi đua 3 nhất trong lực lượng CAND
+          - generic [ref=e128]:
+            - text: "\"Kỷ luật nhất"
+            - text: Trung thành nhất
+            - text: Gần dân nhất"
+    - generic [ref=e129]:
+      - generic [ref=e130]:
+        - img [ref=e132]
+        - heading "Tóm tắt quá trình công tác" [level=2] [ref=e135]
+      - generic [ref=e137]:
+        - generic [ref=e138]:
+          - img [ref=e140]
+          - generic [ref=e142]:
+            - heading "Công tác chuyên môn (CAND)" [level=4] [ref=e143]
+            - list [ref=e144]:
+              - listitem [ref=e145]:
+                - generic [ref=e146]: •
+                - text: Đã từng công tác tại Phòng Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu Công an tỉnh Lâm Đồng.
+              - listitem [ref=e147]:
+                - generic [ref=e148]: •
+                - text: Phó Đội trưởng Đội Cảnh sát kinh tế Công an TP. Đà Lạt.
+              - listitem [ref=e149]:
+                - generic [ref=e150]: •
+                - text: Phó Trưởng Công an huyện Đơn Dương.
+              - listitem [ref=e151]:
+                - generic [ref=e152]: •
+                - text: Phó Trưởng phòng Cảnh sát điều tra tội phạm về tham nhũng, kinh tế, buôn lậu và môi trường Công an tỉnh.
+              - listitem [ref=e153]:
+                - generic [ref=e154]: •
+                - text: "Hiện nay: Trưởng Công an phường Lâm Viên - Đà Lạt."
+        - generic [ref=e155]:
+          - img [ref=e157]
+          - generic [ref=e159]:
+            - heading "Công tác Đảng, Đoàn thể" [level=4] [ref=e160]
+            - list [ref=e161]:
+              - listitem [ref=e162]:
+                - generic [ref=e163]: •
+                - text: Ủy viên Ban Thường vụ Tỉnh đoàn.
+              - listitem [ref=e164]:
+                - generic [ref=e165]: •
+                - text: Ủy viên Ban Chấp hành Đảng bộ Công an tỉnh.
+              - listitem [ref=e166]:
+                - generic [ref=e167]: •
+                - text: Bí thư Đoàn Thanh niên, Trưởng Ban Thanh niên Công an tỉnh.
+              - listitem [ref=e168]:
+                - generic [ref=e169]: •
+                - text: "Hiện nay: Ủy viên Ban Thường vụ Đảng ủy phường, Bí thư Chi bộ Công an phường."
+        - generic [ref=e170]:
+          - img [ref=e172]
+          - generic [ref=e178]:
+            - heading "Khen thưởng tiêu biểu" [level=4] [ref=e179]
+            - list [ref=e180]:
+              - listitem [ref=e181]:
+                - img [ref=e182]
+                - text: Trưởng thành Chiến sĩ thi đua toàn lực lượng Công an nhân dân năm 2023.
+              - listitem [ref=e184]:
+                - img [ref=e185]
+                - text: Huy chương Chiến sĩ vẻ vang hạng Ba.
+              - listitem [ref=e187]:
+                - img [ref=e188]
+                - text: 05 Bằng khen của Bộ trưởng Bộ Công an.
+              - listitem [ref=e190]:
+                - img [ref=e191]
+                - text: 02 Bằng khen của Chủ tịch UBND tỉnh Lâm Đồng.
+              - listitem [ref=e193]:
+                - img [ref=e194]
+                - text: 01 Bằng khen của Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh.
+    - generic [ref=e196]:
+      - img [ref=e198]
+      - heading "Chương trình hành động" [level=2] [ref=e202]
+      - paragraph [ref=e203]: "\"Nếu được cử tri tín nhiệm bầu cử đại biểu Hội đồng nhân dân phường Lâm Viên - Đà Lạt nhiệm kỳ 2026-2031, tôi xin cam kết tập trung thực hiện các nội dung sau:\""
+    - generic [ref=e204]:
+      - generic [ref=e205]:
+        - generic: "01"
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - img [ref=e210]
+            - heading "Thực hiện nghiêm túc chức năng, nhiệm vụ của đại biểu HĐND" [level=4] [ref=e215]
+          - paragraph [ref=e216]: Tích cực phát huy vai trò, trách nhiệm của đại biểu dân cử trong thảo luận, góp ý và chất vấn các vấn đề cử tri quan tâm. Chủ động nghiên cứu kỹ văn bản, tài liệu trước kỳ họp, lắng nghe và tập hợp ý kiến phản ánh của nhân dân để bảo đảm các nghị quyết sát thực tiễn, khả thi.
+      - generic [ref=e217]:
+        - generic: "02"
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - img [ref=e222]
+            - heading "Gắn bó chặt chẽ với cử tri" [level=4] [ref=e227]
+          - paragraph [ref=e228]: Gần dân nhất, sâu sát, lắng nghe nhân dân để phục vụ tốt nhất. Giữ mối liên hệ mật thiết với cử tri; dành nhiều thời gian gặp gỡ, tiếp xúc, tìm hiểu tâm tư nguyện vọng chính đáng của người dân để phản ánh kịp thời đến HĐND và các cơ quan có thẩm quyền.
+      - generic [ref=e229]:
+        - generic: "03"
+        - generic [ref=e231]:
+          - generic [ref=e232]:
+            - img [ref=e234]
+            - heading "Tăng cường giám sát các lĩnh vực cử tri quan tâm" [level=4] [ref=e238]
+          - paragraph [ref=e239]: "Quyết liệt đôn đốc, giám sát việc giải quyết kiến nghị của người dân. Tập trung vào các lĩnh vực: ANTT, an sinh xã hội, trật tự đô thị, môi trường, y tế, giáo dục. Đấu tranh phòng chống tham nhũng, lãng phí, tiêu cực. Thúc đẩy tiến độ các dự án hạ tầng và phòng chống tội phạm trộm cắp."
+      - generic [ref=e240]:
+        - generic: "04"
+        - generic [ref=e242]:
+          - generic [ref=e243]:
+            - img [ref=e245]
+            - heading "Đóng góp xây dựng chính sách phát triển bền vững" [level=4] [ref=e249]
+          - paragraph [ref=e250]: Đề xuất tháo gỡ "rào cản", "điểm nghẽn" trong phát triển kinh tế - xã hội. Tham mưu thu hút đầu tư, đẩy mạnh đổi mới sáng tạo và chuyển đổi số. Phát triển thương mại, dịch vụ, du lịch chất lượng cao gắn với kinh tế đêm. Nâng cao giá trị nông nghiệp và bảo vệ môi trường.
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - img [ref=e254]
+        - heading "Nhiệm vụ trọng tâm CAND" [level=3] [ref=e257]
+      - generic [ref=e258]:
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - img [ref=e262]
+            - heading "04 Nhiệm vụ trọng tâm" [level=4] [ref=e266]
+            - paragraph [ref=e267]: Tập trung xây dựng lực lượng
+          - list [ref=e268]:
+            - listitem [ref=e269]:
+              - img [ref=e271]
+              - generic [ref=e273]: Gương mẫu, đi đầu thực hiện chủ trương.
+            - listitem [ref=e274]:
+              - img [ref=e276]
+              - generic [ref=e278]: Ứng dụng KHCN, chuyển đổi số.
+            - listitem [ref=e279]:
+              - img [ref=e281]
+              - generic [ref=e283]: Đổi mới tư duy sang "phục vụ".
+            - listitem [ref=e284]:
+              - img [ref=e286]
+              - generic [ref=e288]: Xây dựng Công an phường vững mạnh.
+          - generic:
+            - img
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - img [ref=e292]
+            - heading "An ninh trật tự" [level=4] [ref=e295]
+            - paragraph [ref=e296]: Bảo vệ cuộc sống bình yên
+          - list [ref=e297]:
+            - listitem [ref=e298]:
+              - img [ref=e300]
+              - generic [ref=e302]: Kéo giảm tội phạm hàng năm.
+            - listitem [ref=e303]:
+              - img [ref=e305]
+              - generic [ref=e307]: Hạn chế tai nạn giao thông, cháy nổ.
+            - listitem [ref=e308]:
+              - img [ref=e310]
+              - generic [ref=e312]: Xây dựng phường không ma túy.
+            - listitem [ref=e313]:
+              - img [ref=e315]
+              - generic [ref=e317]: Đảm bảo an toàn từng con đường.
+          - generic:
+            - img
+        - generic [ref=e318]:
+          - generic [ref=e319]:
+            - img [ref=e321]
+            - heading "Cải cách hành chính" [level=4] [ref=e324]
+            - paragraph [ref=e325]: Vì nhân dân phục vụ
+          - list [ref=e326]:
+            - listitem [ref=e327]:
+              - img [ref=e329]
+              - generic [ref=e331]: Chuyển đổi số trong giải quyết TTHC.
+            - listitem [ref=e332]:
+              - img [ref=e334]
+              - generic [ref=e336]: Phục vụ người dân tốt nhất, nhanh nhất.
+            - listitem [ref=e337]:
+              - img [ref=e339]
+              - generic [ref=e341]: Công khai, minh bạch quy trình.
+          - generic:
+            - img
+  - main [ref=e342]:
+    - generic [ref=e344]:
+      - generic:
+        - img
+      - generic [ref=e345]:
+        - heading "Kính thưa quý cử tri!" [level=3] [ref=e346]: Kính thưa quý cử tri!
+        - generic [ref=e349]:
+          - paragraph [ref=e350]: "\"Tôi xin cam kết sẽ nỗ lực hết sức mình để thực hiện đầy đủ trách nhiệm của người đại biểu dân cử, giữ mối liên hệ thường xuyên với cử tri; phản ánh trung thực, kịp thời ý kiến, kiến nghị của nhân dân; tích cực tham gia thảo luận, quyết định và giám sát các vấn đề quan trọng của địa phương.\""
+          - paragraph [ref=e352]: "\"Tôi mong nhận được sự tín nhiệm, ủng hộ của cử tri và tiếp tục nhận được sự theo dõi, giám sát, góp ý của cử tri; coi đó là động lực để không ngừng hoàn thiện bản thân và thực hiện tốt nhiệm vụ được giao.\""
+          - paragraph [ref=e353]: Kính chúc quý vị đại biểu và bà con cử tri mạnh khỏe, hạnh phúc và thành công.
+        - generic [ref=e354]:
+          - img [ref=e356]
+          - paragraph [ref=e358]: Trân trọng cảm ơn
+          - paragraph [ref=e360]: Lê Ngô Hồng Vũ
